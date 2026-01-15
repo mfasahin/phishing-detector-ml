@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model dosyaları (büyük dosyalar)
+*.pkl
+*.h5
+*.pt
+*.onnx
+*.tflite
+
+# Android JSON dosyaları (büyük dosyalar, gerektiğinde eklenebilir)
+# tfidf_android.json
+# model_android.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Veri dosyaları (opsiyonel, gerektiğinde eklenebilir)
+# *.csv
+
+# Logs
+*.log
